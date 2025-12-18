@@ -1,0 +1,103 @@
+2025-12-11 19:31:28,956-INFO-Ingestingbegin_inventory.csv in db
+2025-12-11 19:31:33,012-INFO-Ingestingend_inventory.csv in db
+2025-12-11 19:31:40,091-INFO-Ingestingpurchases.csv in db
+2025-12-11 19:32:55,935-INFO-Ingestingpurchase_prices.csv in db
+2025-12-11 19:33:09,383-INFO-Ingestingsales.csv in db
+2025-12-11 19:47:50,485-INFO-Ingestingvendor_invoice.csv in db
+2025-12-11 19:51:04,902-INFO-Ingesting begin_inventory.csv in db
+2025-12-11 19:51:08,698-INFO-Ingesting end_inventory.csv in db
+2025-12-11 19:51:20,829-INFO-Ingesting purchases.csv in db
+2025-12-11 19:52:28,957-INFO-Ingesting purchase_prices.csv in db
+2025-12-11 19:52:41,943-INFO-Ingesting sales.csv in db
+2025-12-11 20:06:39,615-INFO-Ingesting vendor_invoice.csv in db
+2025-12-11 20:06:39,869-INFO-**********Ingestion Complete************
+2025-12-11 20:06:39,869-INFO-Total Time Taken:15.587002297242483 minutes
+2025-12-15 18:30:01,815-INFO-Creating Vendor Summary Table ..... 
+2025-12-15 18:31:39,663-INFO-Ingesting begin_inventory.csv in db
+2025-12-15 18:31:44,552-INFO-Ingesting end_inventory.csv in db
+2025-12-15 18:31:53,329-INFO-Ingesting purchases.csv in db
+2025-12-15 18:33:13,869-INFO-Ingesting purchase_prices.csv in db
+2025-12-15 18:33:28,688-INFO-Ingesting sales.csv in db
+2025-12-15 18:48:29,756-INFO-Ingesting vendor_invoice.csv in db
+2025-12-15 18:48:30,275-INFO-**********Ingestion Complete************
+2025-12-15 18:48:30,275-INFO-Total Time Taken:16.84793564478556 minutes
+2025-12-15 19:14:20,374-INFO-Vendor summary job started
+2025-12-15 19:14:20,374-INFO-Creating vendor sales summary...
+2025-12-15 19:14:48,917-INFO-Vendor summary created in 28.54 seconds
+2025-12-15 19:14:48,917-INFO-Cleaning data...
+2025-12-15 19:14:48,930-INFO-Data cleaned in 0.01 seconds
+2025-12-15 19:14:48,930-INFO-Ingesting data into MySQL...
+2025-12-15 19:14:49,609-INFO-Data ingested in 0.68 seconds
+2025-12-15 19:14:49,609-INFO-Job completed in 29.24 seconds
+2025-12-15 19:19:05,399-INFO-Creating Vendor Summary Table.....
+2025-12-15 19:19:33,564-INFO-
+   VendorNumber                   VendorName  Brand              Description  \
+0          1128  BROWN-FORMAN CORP             1233  Jack Daniels No 7 Black   
+1          4425        MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035  PERNOD RICARD USA             8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC      4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC      3545          Ketel One Vodka   
+
+   PurchasePrice  TotalPurchaseQuantity  TotalPurchaseDollars Volume  \
+0          26.27               145080.0            3811251.60   1750   
+1          23.19               164038.0            3804041.22   1750   
+2          18.24               187407.0            3418303.68   1750   
+3          16.17               201682.0            3261197.94   1750   
+4          21.89               138109.0            3023206.01   1750   
+
+   ActualPrice  TotalSalesDollars  TotalSalesQuantity  TotalSalesPrice  \
+0        36.99       5.101920e+06            142049.0        672819.31   
+1        28.99       4.819073e+06            160247.0        561512.37   
+2        24.99       4.538121e+06            187140.0        461140.15   
+3        22.99       4.475973e+06            200412.0        420050.01   
+4        29.99       4.223108e+06            135838.0        545778.28   
+
+   TotalExciseTax  FreightCost  
+0       260999.20     68601.68  
+1       294438.66    144929.24  
+2       343854.07    123780.22  
+3       368242.80    257032.07  
+4       249587.83    257032.07  
+2025-12-15 19:19:33,572-INFO-Rows fetched: 10692
+2025-12-15 19:19:33,572-INFO-Extraction time: 28.17s
+2025-12-15 19:19:33,572-INFO-Cleaning & Transforming Data.....
+2025-12-15 19:19:33,583-INFO-
+   VendorNumber                VendorName  Brand              Description  \
+0          1128         BROWN-FORMAN CORP   1233  Jack Daniels No 7 Black   
+1          4425     MARTIGNETTI COMPANIES   3405    Tito's Handmade Vodka   
+2         17035         PERNOD RICARD USA   8068         Absolut 80 Proof   
+3          3960  DIAGEO NORTH AMERICA INC   4261   Capt Morgan Spiced Rum   
+4          3960  DIAGEO NORTH AMERICA INC   3545          Ketel One Vodka   
+
+   PurchasePrice  TotalPurchaseQuantity  TotalPurchaseDollars  Volume  \
+0          26.27               145080.0            3811251.60  1750.0   
+1          23.19               164038.0            3804041.22  1750.0   
+2          18.24               187407.0            3418303.68  1750.0   
+3          16.17               201682.0            3261197.94  1750.0   
+4          21.89               138109.0            3023206.01  1750.0   
+
+   ActualPrice  TotalSalesDollars  TotalSalesQuantity  TotalSalesPrice  \
+0        36.99       5.101920e+06            142049.0        672819.31   
+1        28.99       4.819073e+06            160247.0        561512.37   
+2        24.99       4.538121e+06            187140.0        461140.15   
+3        22.99       4.475973e+06            200412.0        420050.01   
+4        29.99       4.223108e+06            135838.0        545778.28   
+
+   TotalExciseTax  FreightCost  GrossProfit  ProfitMargin  StockTurnover  \
+0       260999.20     68601.68   1290667.91     25.297693       0.979108   
+1       294438.66    144929.24   1015032.27     21.062810       0.976890   
+2       343854.07    123780.22   1119816.92     24.675786       0.998575   
+3       368242.80    257032.07   1214774.94     27.139908       0.993703   
+4       249587.83    257032.07   1199901.61     28.412764       0.983556   
+
+   SalesToPurchaseRatio  
+0              1.338647  
+1              1.266830  
+2              1.327594  
+3              1.372493  
+4              1.396897  
+2025-12-15 19:19:33,587-INFO-Transformation time: 0.02s
+2025-12-15 19:19:33,587-INFO-Ingesting data into MySQL.....
+2025-12-15 19:19:34,164-INFO-Rows inserted: 10692
+2025-12-15 19:19:34,165-INFO-Load time: 0.58s
+2025-12-15 19:19:34,165-INFO-Pipeline completed in 28.77s
